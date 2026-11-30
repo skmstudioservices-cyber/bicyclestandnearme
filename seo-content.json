@@ -1,0 +1,69 @@
+{
+  "origin": "https://bicyclestandnearme.pages.dev",
+  "siteName": "Bicycle Stands Near Me",
+  "slug": "bicycle-parking-and-locking-guide",
+  "categoryLabel": "bicycle parking stand",
+  "kicker": "Cycle parking and security",
+  "title": "Finding Bicycle Parking Near You: Racks, Locks, Access and Security Checks",
+  "description": "Choose a bicycle parking location with checks for rack type, secure locking points, visibility, access hours and safe pedestrian routes.",
+  "intro": "A bicycle parking pin does not guarantee a secure rack or staffed facility. Before leaving a cycle, check whether the rack is fixed, visible and suitable for your frame and wheel, and whether the location has rules or time limits.",
+  "guideCardTitle": "Bicycle parking guide: racks, locks and secure parking",
+  "guideCardDescription": "Check the rack and use a lock that secures the bicycle to a fixed object.",
+  "sections": [
+    {
+      "heading": "Choose a suitable rack and location",
+      "body": "A good parking point has a fixed rack or designated space that supports the bicycle and provides a solid locking point. Avoid blocking footpaths, ramps, entrances or emergency routes. If a facility has a time limit or restricted opening hours, confirm those rules before locking the cycle.",
+      "points": [
+        "Look for a rack fixed to the ground or a secure structure.",
+        "Choose a visible, well-lit location where permitted.",
+        "Avoid blocking pedestrian and wheelchair access.",
+        "Check posted time limits and collection hours."
+      ]
+    },
+    {
+      "heading": "Lock the frame and a wheel",
+      "body": "Locking only a removable front wheel can leave the frame vulnerable. Use a suitable lock to secure the frame to a fixed rack and include a wheel where practical. Remove lights, bags and easily detached accessories. No lock can guarantee security, so consider the location and expected parking duration.",
+      "points": [
+        "Secure the frame to a fixed rack or anchor.",
+        "Include a wheel in the locking arrangement where possible.",
+        "Remove portable lights and accessories.",
+        "Keep the lock key or combination secure."
+      ]
+    },
+    {
+      "heading": "Confirm facility rules and report missing racks",
+      "body": "Transit stations, offices, campuses and commercial buildings may have designated cycle stands with different access rules. Ask whether a ticket, fee or registration is required. If a map pin is missing, obstructed or incorrectly placed, report it so other cyclists can check the facility before arriving.",
+      "points": [
+        "Check whether the stand is public or restricted to customers or staff.",
+        "Ask about charges, tickets and overnight storage.",
+        "Note the exact entrance and rack location.",
+        "Report incorrect or missing facility information."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a bicycle stand listing guarantee secure parking?",
+      "a": "No. Check whether a fixed rack is present, the area is visible and the facility is authorised for public use. A map pin is not a security guarantee."
+    },
+    {
+      "q": "How should I lock a bicycle at a public stand?",
+      "a": "Secure the frame to a fixed rack and include a wheel where practical. Remove portable accessories and choose a visible location."
+    },
+    {
+      "q": "Can bicycles be parked overnight at a cycle stand?",
+      "a": "Rules vary by facility. Confirm opening hours, overnight storage and any ticket or fee requirements before leaving the bicycle."
+    },
+    {
+      "q": "What should I do if a cycle rack is missing or damaged?",
+      "a": "Report the location and issue to the facility manager or the relevant local authority, and update the directory listing if a correction option is available."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Housing and Urban Affairs",
+      "url": "https://mohua.gov.in/",
+      "note": "Urban mobility and public space information; local facility rules vary."
+    }
+  ]
+}
