@@ -65,5 +65,66 @@
       "url": "https://mohua.gov.in/",
       "note": "Urban mobility and public space information; local facility rules vary."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "bicycle-parking-locking-and-theft-prevention-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "bicycle parking stand",
+      "title": "Bicycle Parking Guide: Secure Locking, Location and Theft Prevention",
+      "description": "Choose a bicycle parking location and reduce theft risk with practical checks for racks, locks, visibility and collection.",
+      "intro": "A bicycle-stand listing can help you find a parking area, but it does not confirm that racks are secure, supervised or available. Check the actual facility, use a suitable lock and avoid leaving a bicycle where it blocks pedestrian or emergency access.",
+      "sections": [
+        {
+          "heading": "Check the rack and its surroundings",
+          "body": "Look for a fixed rack or designated parking area that is visible and does not obstruct pathways. Avoid attaching a bicycle to removable street furniture, gates or emergency infrastructure. If parking is inside a station or complex, check any ticket, time or access rules before leaving the bicycle.",
+          "points": [
+            "Choose a fixed rack or designated parking space.",
+            "Check that the rack is not loose or easily removable.",
+            "Keep pedestrian routes, ramps and exits clear."
+          ]
+        },
+        {
+          "heading": "Lock the frame and a wheel",
+          "body": "Use a quality lock suited to the bicycle and the parking environment. Secure the frame to an immovable rack and include a wheel when possible. Remove lights, bags and accessories that can be detached quickly, and avoid leaving valuables on the bicycle.",
+          "points": [
+            "Lock the frame to a fixed rack rather than only a wheel.",
+            "Use a second lock or secure a wheel where practical.",
+            "Remove portable accessories and take a photo of the parked bicycle."
+          ]
+        },
+        {
+          "heading": "Check supervision and parking conditions",
+          "body": "Some facilities have attendants or controlled access; others are open street racks without supervision. Ask about charges, operating hours and collection procedures where relevant. Do not assume that a map listing implies CCTV, insurance or responsibility for theft or damage.",
+          "points": [
+            "Confirm any fee, time limit or attendant arrangement.",
+            "Ask who to contact if a bicycle is missing or damaged.",
+            "Do not leave valuables or a removable battery unattended."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a bicycle parking listing guarantee security?",
+          "a": "No. It identifies a possible parking location but does not confirm supervision, CCTV or insurance."
+        },
+        {
+          "q": "What is the safest way to lock a bicycle?",
+          "a": "Secure the frame to a fixed rack with a suitable lock and include a wheel where possible. Remove accessories and valuables."
+        },
+        {
+          "q": "Can I leave my bicycle overnight?",
+          "a": "Check the facility's rules and access hours. Do not assume overnight parking is permitted."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Housing and Urban Affairs",
+          "url": "https://mohua.gov.in/",
+          "note": "Urban mobility and public space information; local facility rules vary."
+        }
+      ]
+    }
   ]
 }
